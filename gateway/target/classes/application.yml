@@ -1,0 +1,18 @@
+server:
+  port: 8090
+spring:
+  cloud:
+    gateway:
+      routes:
+        - id: restaurant
+          uri: http://localhost:8081
+          predicates:
+            - Path=/api/restaurants/**
+        - id: order
+          uri: http://localhost:8082
+          predicates:
+            - Path=/api/orders/**
+        - id: delivery
+          uri: http://localhost:8083
+          predicates:
+            - Path=/api/deliverys/**

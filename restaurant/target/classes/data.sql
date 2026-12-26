@@ -1,0 +1,2 @@
+DELETE FROM menu WHERE id=5;
+INSERT INTO menu VALUES (1,'Burger','🍽',149,40),(2,'Pizza','🍽',249,40),(3,'Pasta','🍽',179,40),(4,'Chicken Biryani','🍽',249,40),(6,'Tacos','🍽',199,40),(7,'Sushi Platter','🍽',499,40),(8,'Gulab Jamun','🍽',99,40),(9,'Paneer Tikka','🍽',229,40),(10,'Chole Bhature','🍽',149,40),(11,'Pav Bhaji','🍽',129,40),(12,'Pani Puri','🍽',69,40),(13,'Masala Dosa','🍽',119,40),(14,'Choco Lava Cake','🍽',139,40),(15,'Butter Chicken & Naan','🍽',299,40) ON DUPLICATE KEY UPDATE name=VALUES(name), emoji=VALUES(emoji), price=VALUES(price);

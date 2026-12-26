@@ -1,0 +1,1 @@
+CREATE TABLE IF NOT EXISTS menu(id INT PRIMARY KEY, name VARCHAR(60), emoji VARCHAR(10), price INT, stock INT);
